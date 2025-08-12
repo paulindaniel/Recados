@@ -1,0 +1,243 @@
+
+
+import { StyleSheet, Platform } from 'react-native';
+
+const cores = {
+  background: '#f0e8ff',
+  primary: '#512da8',
+  primaryLight: '#7e57c2',
+  primaryLighter: '#b39ddb',
+  cardBackground: '#fceefc',
+  textPrimary: '#311b92',
+  textSecondary: '#666',
+  white: '#fff',
+  black: '#000',
+  error: '#e57373',
+  errorDark: '#c62828',
+};
+
+
+export const mainStyles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: cores.background,
+  },
+  mainHeader: {
+    backgroundColor: '#d1c4e9',
+    padding: 15,
+    margin: 15,
+    borderRadius: 12,
+    borderWidth: 2,
+    borderColor: cores.primary,
+    alignItems: 'center',
+
+    shadowColor: cores.black,
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.1,
+    shadowRadius: 6,
+    elevation: 5,
+  },
+  headerTitle: {
+    color: cores.textPrimary,
+    fontSize: 28,
+    fontFamily: Platform.OS === 'ios' ? 'Kalam' : 'sans-serif',
+    fontWeight: '700',
+  },
+  searchContainer: {
+    flexDirection: 'row',
+    marginHorizontal: 15,
+    marginBottom: 20,
+  },
+  searchInput: {
+    flex: 1,
+    paddingVertical: 12,
+    paddingHorizontal: 20,
+    backgroundColor: cores.white,
+    borderWidth: 2,
+    borderColor: cores.primaryLighter,
+    borderRightWidth: 0,
+    borderTopLeftRadius: 20,
+    borderBottomLeftRadius: 20,
+    fontSize: 16,
+  },
+  searchButton: {
+    padding: 12,
+    backgroundColor: cores.primaryLight,
+    borderWidth: 2,
+    borderColor: cores.primaryLight,
+    borderTopRightRadius: 20,
+    borderBottomRightRadius: 20,
+    justifyContent: 'center',
+  },
+  muralContainer: {
+    paddingHorizontal: 15,
+    paddingBottom: 100,
+  },
+  floatingButton: {
+    position: 'absolute',
+    bottom: 30,
+    right: 30,
+    width: 60,
+    height: 60,
+    borderRadius: 30,
+    backgroundColor: '#5e35b1',
+    justifyContent: 'center',
+    alignItems: 'center',
+    elevation: 8,
+    shadowColor: cores.black,
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+  },
+  floatingButtonText: {
+    color: cores.white,
+    fontSize: 36,
+    lineHeight: 36,
+  },
+});
+
+
+export const cardStyles = StyleSheet.create({
+  recado: {
+    backgroundColor: cores.cardBackground,
+    borderWidth: 1,
+    borderColor: cores.primaryLighter,
+    borderRadius: 6,
+    marginBottom: 20,
+    elevation: 4,
+    shadowColor: cores.black,
+    shadowOffset: { width: 3, height: 3 },
+    shadowOpacity: 0.15,
+    shadowRadius: 8,
+  },
+  titleBar: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingVertical: 4,
+    paddingHorizontal: 8,
+    borderBottomWidth: 1,
+    borderColor: '#a48cd1',
+    borderTopLeftRadius: 5,
+    borderTopRightRadius: 5,
+  },
+  autor: {
+    fontWeight: 'bold',
+    fontSize: 14,
+    color: cores.textPrimary,
+  },
+  windowControls: {
+    flexDirection: 'row',
+    gap: 4,
+  },
+  controlButton: {
+    width: 22,
+    height: 20,
+    borderWidth: 1,
+    borderRadius: 3,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderColor: '#8e6dbe',
+    backgroundColor: cores.primaryLighter,
+  },
+  controlButtonClose: {
+    backgroundColor: cores.error,
+    borderColor: cores.errorDark,
+  },
+  controlButtonText: {
+    fontFamily: Platform.OS === 'ios' ? 'Arial Black' : 'sans-serif-black',
+    fontSize: 14,
+    color: cores.textPrimary,
+    fontWeight: '900',
+    lineHeight: 14,
+    paddingBottom: Platform.OS === 'android' ? 2 : 0,
+  },
+  controlButtonTextClose: {
+    color: cores.white,
+  },
+  menuBar: {
+    backgroundColor: cores.cardBackground,
+    paddingVertical: 4,
+    paddingHorizontal: 8,
+    borderBottomWidth: 1,
+    borderColor: '#fecdd3',
+  },
+  menuBarText: {
+    fontSize: 13,
+    color: '#555',
+  },
+  recadoBody: {
+    padding: 15,
+    gap: 15,
+  },
+  mensagem: {
+    fontSize: 15,
+    lineHeight: 22,
+    color: '#333',
+  },
+  data: {
+    fontSize: 12,
+    color: cores.textSecondary,
+    textAlign: 'right',
+    borderTopWidth: 1,
+    borderTopColor: '#ccc',
+    borderStyle: 'dashed',
+    paddingTop: 8,
+    marginTop: 10,
+  },
+});
+export const modalStyles = StyleSheet.create({
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0, 0, 0, 0.5)',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  modalContent: {
+    backgroundColor: '#fefefe',
+    padding: 30,
+    borderRadius: 12,
+    width: '90%',
+    maxWidth: 500,
+    elevation: 10,
+    shadowColor: cores.black,
+    shadowOpacity: 0.3,
+    shadowRadius: 15,
+  },
+  closeButton: {
+    position: 'absolute',
+    top: 10,
+    right: 15,
+  },
+  formTitle: {
+    textAlign: 'center',
+    marginTop: 0,
+    marginBottom: 20,
+    fontSize: 24,
+    color: cores.textPrimary,
+    fontFamily: Platform.OS === 'ios' ? 'Kalam' : 'sans-serif',
+  },
+  form: {
+    gap: 15,
+  },
+  formInput: {
+    padding: 12,
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: cores.primaryLighter,
+    fontSize: 16,
+    backgroundColor: cores.white,
+  },
+  formButton: {
+    paddingVertical: 12,
+    borderRadius: 10,
+    borderWidth: 2,
+    borderColor: '#5e35b1',
+    backgroundColor: cores.primaryLighter,
+    alignItems: 'center',
+  },
+  formButtonText: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: cores.white,
+  },
+});
